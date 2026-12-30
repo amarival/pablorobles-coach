@@ -3,10 +3,10 @@
 Rules for maintaining this repository consistently across all stages:
 
 1. **Zero Frameworks / Static First:** Plain semantic HTML, CSS custom properties (design tokens), and vanilla JS (`script.js`). Deploy directly on Cloudflare Pages from GitHub (`main`).
-2. **Strict Two-Path Architecture:**
+2. **Strict Two-Path Architecture & Service Color Palettes:**
    - Homepage (`/es/`, `/en/`) is a 5-second router — never mix full sales copy for both services on the homepage.
-   - Service A (Nutrition): `/es/nutricion/` ↔ `/en/nutrition/`
-   - Service B (Habit & Mindset Change): `/es/cambio/` ↔ `/en/change/`
+   - Service A (Nutrition): `/es/nutricion/` ↔ `/en/nutrition/` — **Light green + white surfaces, black text, orange pop accent** (WCAG AA compliant).
+   - Service B (Habit & Mindset Change / Wellness — **The CONTROL System**, 7-step conscious method, **no hypnosis**): `/es/cambio/` ↔ `/en/change/` — **Light blue + white surfaces, black text, dark blue or orange pop accent** (WCAG AA compliant).
    - Discreet bridge to the other service appears **only after** each landing page's final CTA.
 3. **Bilingual Parity (`/es/` & `/en/`):**
    - Every content change updates both Spanish and English twin pages with culturally adapted copy (no browser JS translation).
