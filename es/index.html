@@ -3,36 +3,351 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pablo Robles — Nutrición y Cambio de Hábitos</title>
-  <meta name="description" content="Elige tu camino con Pablo Robles: coaching de nutrición y estilo de vida, o coaching de cambio de hábitos y mentalidad.">
+  <title>Pablo Robles — Coaching de Nutrición y Cambio de Hábitos</title>
+  <meta name="description" content="Elige tu camino con Pablo Robles: coaching de nutrición y estilo de vida, o coaching de cambio de hábitos y mentalidad con el Sistema CONTROL.">
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
   <link rel="canonical" href="https://pabloroblescoach.com/es/">
   <link rel="alternate" hreflang="es" href="https://pabloroblescoach.com/es/">
   <link rel="alternate" hreflang="en" href="https://pabloroblescoach.com/en/">
   <link rel="alternate" hreflang="x-default" href="https://pabloroblescoach.com/">
-  <link rel="stylesheet" href="/styles.css?v=20261230a">
+  <link rel="stylesheet" href="/styles.css?v=20261230b">
 </head>
-<body>
+<body data-theme="router">
+  <a class="skip-link" href="#main-content">Ir al contenido principal</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="/es/">Pablo Robles</a>
-      <nav aria-label="Navegación principal">
-        <a href="/es/nutricion/">Nutrición</a>
-        <a href="/es/cambio/">Cambio</a>
-        <a href="/es/sobre-mi/">Sobre Pablo</a>
-        <a href="/es/contacto/">Contacto</a>
-        <a href="/en/" data-lang="en" lang="en" hreflang="en">EN</a>
+    <div class="container header-row">
+      <a class="brand-link" href="/es/" aria-current="page">
+        <img class="brand-mark" src="/assets/images/favicon.svg" alt="" width="36" height="36" decoding="async">
+        <span>Pablo Robles</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegación principal">
+        <a class="nav-link nav-link--nutri" href="/es/nutricion/">Nutrición</a>
+        <a class="nav-link nav-link--change" href="/es/cambio/">Cambio (CONTROL)</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link" data-dropdown-toggle aria-expanded="false" aria-haspopup="true">
+            Más <span aria-hidden="true">▾</span>
+          </button>
+          <div class="dropdown-panel" role="menu">
+            <a href="/es/sobre-mi/" role="menuitem">Sobre Pablo</a>
+            <a href="/es/contacto/" role="menuitem">Contacto y agenda</a>
+            <a href="/es/privacidad/" role="menuitem">Privacidad y alcance</a>
+          </div>
+        </div>
+        <a class="btn btn-orange btn-sm" href="/es/contacto/?servicio=orientacion">Agenda una llamada</a>
+        <div class="lang-switch" aria-label="Idioma">
+          <span class="is-active" aria-current="true">ES</span>
+          <a href="/en/" data-lang="en" lang="en" hreflang="en">EN</a>
+        </div>
       </nav>
+
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer">
+        Menú
+      </button>
     </div>
   </header>
 
-  <main class="shell">
-    <section class="scaffold-card" aria-labelledby="home-es-title">
-      <p class="eyebrow">Estructura inicial · Etapa 2</p>
-      <h1 id="home-es-title">¿Qué te trae aquí?</h1>
-      <p>Base del repositorio lista para Etapa 3 (Diseño) y Etapa 4 (Construcción).</p>
+  <nav id="mobile-drawer" class="mobile-drawer" data-mobile-drawer aria-hidden="true" aria-label="Menú móvil">
+    <a href="/es/nutricion/">Nutrición y estilo de vida <span aria-hidden="true">→</span></a>
+    <a href="/es/cambio/">Cambio de hábitos (CONTROL) <span aria-hidden="true">→</span></a>
+    <a href="/es/sobre-mi/">Sobre Pablo <span aria-hidden="true">→</span></a>
+    <a href="/es/contacto/">Contacto y agenda <span aria-hidden="true">→</span></a>
+    <a href="/es/privacidad/">Privacidad y aviso de alcance <span aria-hidden="true">→</span></a>
+    <a class="btn btn-orange" href="/es/contacto/?servicio=orientacion">Agenda una llamada</a>
+    <div class="drawer-meta">
+      <span>Idioma:</span>
+      <div class="lang-switch">
+        <span class="is-active">ES</span>
+        <a href="/en/" data-lang="en" lang="en" hreflang="en">EN</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <!-- 1. Router Hero: 5-Second Self-Selection -->
+    <section class="section surface-router-hero" aria-labelledby="router-hero-title">
+      <div class="container router-hero-grid">
+        <div>
+          <span class="eyebrow">Coaching personalizado · Español &amp; English</span>
+          <h1 id="router-hero-title">Come mejor. Vive mejor. Cambia desde dentro.</h1>
+          <p class="lead">¿Qué te trae hoy aquí? Elige el camino que mejor describe lo que necesitas trabajar ahora mismo:</p>
+
+          <div class="router-paths">
+            <a class="glow-card path-card path-card--nutri" href="/es/nutricion/" data-track-event="router_click_nutricion">
+              <div class="path-card-media">
+                <img src="/assets/images/home-nutrition-bowl.webp" alt="Plato colorido de vegetales frescos, granos y hierbas" width="1200" height="800" decoding="async">
+              </div>
+              <span class="eyebrow eyebrow--nutri" style="margin-bottom: 0; align-self: flex-start;">Nutrición y estilo de vida</span>
+              <h2>Quiero mejorar mi alimentación y mi energía</h2>
+              <p>Método concreto, comida real y flexibilidad sin dietas extremas.</p>
+              <span class="path-card-cta">Explorar coaching de nutrición →</span>
+            </a>
+
+            <a class="glow-card path-card path-card--change" href="/es/cambio/" data-track-event="router_click_cambio">
+              <div class="path-card-media">
+                <img src="/assets/images/change-journal-space.webp" alt="Cuaderno abierto y pluma sobre escritorio luminoso para sesiones de reflexión" width="1000" height="750" decoding="async">
+              </div>
+              <span class="eyebrow eyebrow--change" style="margin-bottom: 0; align-self: flex-start;">Cambio y mentalidad · CONTROL</span>
+              <h2>Quiero cambiar hábitos, emociones o patrones que se repiten</h2>
+              <p>Sistema CONTROL de 7 pasos para pensar, sentir y actuar con claridad — sin hipnosis.</p>
+              <span class="path-card-cta">Explorar coaching de cambio →</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-portrait-wrap reveal">
+          <img src="/assets/images/pablo-portrait-slot.svg" alt="Espacio reservado para fotografía real verificada de Pablo Robles" width="640" height="720" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <!-- Floating Overlapping Glass Bridge -->
+    <div class="bridge-overlap">
+      <div class="container">
+        <div class="glass-bridge reveal">
+          <div class="bridge-stat">
+            <div class="bridge-icon bridge-icon--nutri" data-count-to="2">2</div>
+            <div>
+              <strong>Caminos enfocados</strong>
+              <span>Cada programa atiende un problema concreto, sin mezclar mensajes.</span>
+            </div>
+          </div>
+          <div class="bridge-stat">
+            <div class="bridge-icon" data-count-to="7">7</div>
+            <div>
+              <strong>Pasos en el Sistema CONTROL</strong>
+              <span>Cambio consciente y práctico — cero hipnosis.</span>
+            </div>
+          </div>
+          <div class="bridge-stat">
+            <div class="bridge-icon bridge-icon--orange">ES/EN</div>
+            <div>
+              <strong>Acompañamiento bilingüe</strong>
+              <span>Sesiones y materiales adaptados en español e inglés.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. Quién es Pablo (3-Line Editorial Strip) -->
+    <section class="section surface-editorial-pearl" aria-labelledby="who-title">
+      <div class="container">
+        <div class="bento-grid">
+          <article class="glow-card card-pad bento-span-8 reveal">
+            <span class="eyebrow">El hilo común</span>
+            <h2 id="who-title">Quién es Pablo Robles</h2>
+            <p class="lead">Acompaño a personas que quieren transformar su alimentación diaria o romper patrones automáticos de pensamiento y conducta que les impiden avanzar.</p>
+            <p><span class="placeholder-tag">[PABLO_BIO_STORY]</span> · Formación y certificaciones verificadas: <span class="placeholder-tag">[VERIFIED_CREDENTIALS_AND_CERTIFICATIONS]</span>.</p>
+            <div class="hero-actions">
+              <a class="btn btn-outline" href="/es/sobre-mi/">Conoce la historia y formación de Pablo →</a>
+            </div>
+          </article>
+
+          <aside class="glow-card card-pad bento-span-4 reveal" style="background: linear-gradient(155deg, var(--well-soft) 0%, #ffffff 100%);">
+            <span class="eyebrow eyebrow--orange">Claridad y alcance</span>
+            <h3>Acompañamiento honesto</h3>
+            <p>Trabajo desde coaching práctico basado en evidencia y el Sistema CONTROL. Mis sesiones no sustituyen la atención médica ni psicológica.</p>
+            <p><a href="/es/privacidad/">Leer aviso de alcance completo →</a></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Interactive Tabbed Comparison: Two Paths -->
+    <section class="section surface-tabs-split" aria-labelledby="paths-detail-title">
+      <div class="container" data-tabs>
+        <div class="section-header reveal">
+          <span class="eyebrow">Compara en 30 segundos</span>
+          <h2 id="paths-detail-title">Dos caminos distintos, un objetivo claro</h2>
+          <p class="lead">Cada servicio tiene su propia metodología, formato y punto de partida. Selecciona uno para enfocarte o compáralos lado a lado.</p>
+        </div>
+
+        <div class="tab-bar" role="tablist" aria-label="Selector de servicios">
+          <button type="button" class="tab-pill tab-pill--nutri" role="tab" aria-selected="true" data-tab-target="nutricion">Nutrición y estilo de vida</button>
+          <button type="button" class="tab-pill tab-pill--change" role="tab" aria-selected="false" data-tab-target="cambio">Cambio de hábitos (CONTROL)</button>
+        </div>
+
+        <div class="tab-panels-grid" data-mobile-single="true">
+          <article class="glow-card tab-panel-card is-active-panel is-highlighted reveal" data-tab-panel="nutricion" style="background: linear-gradient(165deg, var(--nutri-soft) 0%, #ffffff 55%); border-color: rgba(20, 83, 45, 0.25);">
+            <span class="eyebrow eyebrow--nutri" style="align-self: flex-start;">Camino A · Nutrición</span>
+            <h3>Nutrición moderna adaptada a tu vida</h3>
+            <p>Ideal si dices: «no sé qué comer», «quiero bajar de peso sin extremos» o «busco recuperar mi energía».</p>
+            <ul class="check-list">
+              <li>Evaluación inicial y plan flexible basado en comida real</li>
+              <li>Seguimiento práctico y autonomía a largo plazo</li>
+              <li>Formato: <span class="placeholder-tag">[NUTRITION_DELIVERABLES_AND_FORMAT]</span></li>
+            </ul>
+            <div class="hero-actions" style="margin-top: auto;">
+              <a class="btn btn-orange" href="/es/nutricion/">Ver programa de nutrición →</a>
+            </div>
+          </article>
+
+          <article class="glow-card tab-panel-card reveal" data-tab-panel="cambio" style="background: linear-gradient(165deg, var(--well-soft) 0%, #ffffff 55%); border-color: rgba(15, 61, 117, 0.25);">
+            <span class="eyebrow eyebrow--change" style="align-self: flex-start;">Camino B · Sistema CONTROL</span>
+            <h3>Cambio en cómo piensas, sientes y actúas</h3>
+            <p>Ideal si dices: «siempre abandono», «me saboteo», «como por ansiedad» o «sé qué hacer pero no logro hacerlo».</p>
+            <ul class="check-list check-list--change">
+              <li>Sistema CONTROL de 7 pasos para actualizar patrones subconscientes</li>
+              <li>Sesiones conscientes, confidenciales y sin hipnosis</li>
+              <li>Formato: <span class="placeholder-tag">[CHANGE_DELIVERABLES_AND_FORMAT]</span></li>
+            </ul>
+            <div class="hero-actions" style="margin-top: auto;">
+              <a class="btn btn-blue" href="/es/cambio/">Ver coaching de cambio →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seamless Wave into Dark Midnight Orientation Band -->
+    <div class="wave-bridge" aria-hidden="true" style="background: #f6fafe;">
+      <svg viewBox="0 0 1440 72" preserveAspectRatio="none"><path fill="#0a2540" d="M0,32 C320,82 1080,-10 1440,40 L1440,72 L0,72 Z"/></svg>
+    </div>
+
+    <!-- 4. Interactive Orientation Finder + "Not Sure Which One?" -->
+    <section class="section surface-dark-midnight dark-band" aria-labelledby="unsure-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow eyebrow--dark">¿No sabes cuál necesitas?</span>
+          <h2 id="unsure-title">Si sientes que necesitas ambos, empecemos conversando</h2>
+          <p class="lead" style="color: var(--ink-inverse-soft);">Responde esta pregunta rápida o agenda una llamada de orientación para definir juntos tu mejor primer paso.</p>
+        </div>
+
+        <div class="finder-box reveal" data-path-finder>
+          <h3>¿Cuál frase se parece más a tu momento actual?</h3>
+          <div class="finder-options" role="group" aria-label="Orientador rápido de servicio">
+            <button type="button" class="finder-btn" aria-pressed="false" data-finder-choice="nutricion"
+              data-rec-title="Tu mejor punto de partida: Nutrición y estilo de vida"
+              data-rec-copy="Cuando el obstáculo principal es la organización de comidas, la energía diaria o salir del ciclo de dietas rígidas, empezar por un plan flexible te da claridad inmediata."
+              data-rec-cta="Ir a coaching de nutrición →"
+              data-rec-href="/es/nutricion/">
+              «Necesito saber qué comer sin dietas extremas»
+            </button>
+            <button type="button" class="finder-btn" aria-pressed="false" data-finder-choice="cambio"
+              data-rec-title="Tu mejor punto de partida: Coaching de Cambio (Sistema CONTROL)"
+              data-rec-copy="Cuando sabes exactamente qué deberías hacer pero el autosabotaje, la ansiedad o los hábitos repetitivos te frenan, trabajar los patrones internos con CONTROL desbloquea el cambio."
+              data-rec-cta="Ir a coaching de cambio →"
+              data-rec-href="/es/cambio/">
+              «Sé qué hacer, pero siempre abandono o me saboteo»
+            </button>
+            <button type="button" class="finder-btn" aria-pressed="false" data-finder-choice="ambos"
+              data-rec-title="Tu mejor punto de partida: Llamada de orientación"
+              data-rec-copy="Es muy común que alimentación y hábitos internos se crucen. En una llamada breve revisamos tu caso y definimos por dónde conviene empezar."
+              data-rec-cta="Agendar llamada de orientación →"
+              data-rec-href="/es/contacto/?servicio=orientacion">
+              «Siento que necesito las dos cosas»
+            </button>
+          </div>
+
+          <div class="finder-result" data-finder-result hidden>
+            <h4 data-finder-title style="margin-bottom: 8px;"></h4>
+            <p data-finder-copy style="margin-bottom: 16px;"></p>
+            <a class="btn btn-orange btn-sm" data-finder-cta href="/es/contacto/?servicio=orientacion"></a>
+          </div>
+        </div>
+
+        <div class="hero-actions" style="margin-top: 32px;">
+          <a class="btn btn-orange" href="/es/contacto/?servicio=orientacion">Agenda una llamada de orientación</a>
+          <span style="align-self: center; color: var(--ink-inverse-soft); font-size: 0.94rem;">Detalles de la llamada: <span class="placeholder-tag">[DISCOVERY_CALL_DETAILS]</span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seamless Wave back to Light Editorial Proof Section -->
+    <div class="wave-bridge" aria-hidden="true" style="background: #0f3d75;">
+      <svg viewBox="0 0 1440 72" preserveAspectRatio="none"><path fill="#eef6fb" d="M0,44 C380,-6 1060,82 1440,26 L1440,72 L0,72 Z"/></svg>
+    </div>
+
+    <!-- 5. Tagged Testimonials Deck (Zero Invented Quotes) -->
+    <section class="section surface-editorial-pearl" aria-labelledby="proof-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Experiencias etiquetadas por camino</span>
+          <h2 id="proof-title">Lo que dicen quienes trabajan con Pablo</h2>
+          <p class="lead">Cada testimonio indica claramente su programa y se publica únicamente con autorización escrita, sin promesas de resultados garantizados.</p>
+        </div>
+
+        <div class="card-deck mobile-carousel" data-carousel-label="Testimonios de clientes">
+          <article class="glow-card card-pad reveal" style="border-top: 4px solid var(--nutri-deep);">
+            <span class="eyebrow eyebrow--nutri">Nutrición</span>
+            <h3>Testimonio verificado de Nutrición</h3>
+            <p><span class="placeholder-tag">[TESTIMONIALS_NUTRITION]</span> — Espacio reservado para testimonio real de cliente de nutrición (hábitos, energía y sostenibilidad, con permiso por escrito).</p>
+          </article>
+
+          <article class="glow-card card-pad reveal" style="border-top: 4px solid var(--well-blue);">
+            <span class="eyebrow eyebrow--change">Cambio · CONTROL</span>
+            <h3>Testimonio verificado de Cambio</h3>
+            <p><span class="placeholder-tag">[TESTIMONIALS_CHANGE]</span> — Espacio reservado para testimonio real en primera persona sobre cómo se sintió el proceso con el Sistema CONTROL (con permiso por escrito).</p>
+          </article>
+
+          <article class="glow-card card-pad reveal" style="border-top: 4px solid var(--pop-orange);">
+            <span class="eyebrow eyebrow--orange">Próximamente · Fase 2</span>
+            <h3>Guías gratuitas por camino</h3>
+            <p>Recursos descargables planificados para Fase 2: guía práctica de alimentación semanal y mapa de patrones de hábitos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Dual Closing CTA -->
+    <section class="section surface-tabs-split" aria-labelledby="closing-title">
+      <div class="container">
+        <div class="glow-card card-pad reveal" style="text-align: center; background: linear-gradient(135deg, var(--nutri-soft) 0%, #ffffff 50%, var(--well-soft) 100%);">
+          <span class="eyebrow">Tu siguiente paso</span>
+          <h2 id="closing-title">¿Por dónde quieres empezar hoy?</h2>
+          <p class="lead" style="max-width: 640px; margin-inline: auto;">Elige tu enfoque y conoce el método paso a paso antes de agendar tu llamada de descubrimiento.</p>
+          <div class="hero-actions" style="justify-content: center;">
+            <a class="btn btn-orange" href="/es/nutricion/">Empieza por tu alimentación →</a>
+            <a class="btn btn-blue" href="/es/cambio/">Empieza por tu forma de pensar →</a>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 
-  <script src="/script.js?v=20261230a" defer></script>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Pablo Robles</h3>
+          <p>Coaching de nutrición y estilo de vida, y coaching de cambio de hábitos y mentalidad (Sistema CONTROL).</p>
+          <p>Contacto: <span class="placeholder-tag">[CONTACT_EMAIL]</span></p>
+        </div>
+        <div>
+          <h3>Caminos</h3>
+          <ul class="footer-links">
+            <li><a href="/es/nutricion/">Nutrición y estilo de vida</a></li>
+            <li><a href="/es/cambio/">Cambio de hábitos (CONTROL)</a></li>
+            <li><a href="/es/contacto/?servicio=orientacion">Llamada de orientación</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Información</h3>
+          <ul class="footer-links">
+            <li><a href="/es/sobre-mi/">Sobre Pablo</a></li>
+            <li><a href="/es/contacto/">Contacto y agenda</a></li>
+            <li><a href="/es/privacidad/">Privacidad y aviso de alcance</a></li>
+            <li><span>Redes: <span class="placeholder-tag">[SOCIAL_LINKS]</span></span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Idioma</h3>
+          <div class="lang-switch" style="background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.2);">
+            <span class="is-active" style="background: var(--pop-orange); color: var(--ink-primary);">ES</span>
+            <a href="/en/" data-lang="en" lang="en" hreflang="en" style="color: #ffffff;">EN</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-disclaimer">
+        <span>Aviso de alcance: El coaching ofrecido en este sitio no sustituye la atención médica, dietética clínica ni psicológica.</span>
+        <span>© <span class="placeholder-tag">[LEGAL_ENTITY_OR_FULL_NAME]</span> · pabloroblescoach.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/script.js?v=20261230b" defer></script>
 </body>
 </html>

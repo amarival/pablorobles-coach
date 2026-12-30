@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img" aria-label="Four-stage flexible nutrition coaching progression diagram">
+  <defs>
+    <linearGradient id="nbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E9F7EE"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="24" fill="url(#nbg)"/>
+  <path d="M90 260 C210 150, 320 370, 440 260 S620 160, 710 240" fill="none" stroke="#14532D" stroke-width="4" stroke-dasharray="10 8" opacity="0.45"/>
+  <g transform="translate(70,180)">
+    <rect width="145" height="160" rx="20" fill="#FFFFFF" stroke="#14532D" stroke-opacity="0.2" stroke-width="2"/>
+    <circle cx="72" cy="52" r="24" fill="#D3F0DC"/>
+    <text x="72" y="59" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#14532D">01</text>
+    <rect x="28" y="96" width="88" height="10" rx="5" fill="#14532D" opacity="0.8"/>
+    <rect x="40" y="118" width="64" height="8" rx="4" fill="#2B3746" opacity="0.3"/>
+  </g>
+  <g transform="translate(245,120)">
+    <rect width="145" height="160" rx="20" fill="#FFFFFF" stroke="#14532D" stroke-opacity="0.2" stroke-width="2"/>
+    <circle cx="72" cy="52" r="24" fill="#F97316"/>
+    <text x="72" y="59" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#0B131E">02</text>
+    <rect x="28" y="96" width="88" height="10" rx="5" fill="#0B131E" opacity="0.85"/>
+    <rect x="40" y="118" width="64" height="8" rx="4" fill="#2B3746" opacity="0.3"/>
+  </g>
+  <g transform="translate(420,210)">
+    <rect width="145" height="160" rx="20" fill="#FFFFFF" stroke="#14532D" stroke-opacity="0.2" stroke-width="2"/>
+    <circle cx="72" cy="52" r="24" fill="#D3F0DC"/>
+    <text x="72" y="59" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#14532D">03</text>
+    <rect x="28" y="96" width="88" height="10" rx="5" fill="#14532D" opacity="0.8"/>
+    <rect x="40" y="118" width="64" height="8" rx="4" fill="#2B3746" opacity="0.3"/>
+  </g>
+  <g transform="translate(595,145)">
+    <rect width="145" height="160" rx="20" fill="#14532D"/>
+    <circle cx="72" cy="52" r="24" fill="#F97316"/>
+    <text x="72" y="59" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#0B131E">04</text>
+    <rect x="28" y="96" width="88" height="10" rx="5" fill="#FFFFFF" opacity="0.9"/>
+    <rect x="40" y="118" width="64" height="8" rx="4" fill="#D3F0DC" opacity="0.6"/>
+  </g>
+</svg>

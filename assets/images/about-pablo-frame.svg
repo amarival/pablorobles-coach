@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-label="Editorial visual uniting Nutrition and Habit Change coaching paths for About Pablo">
+  <defs>
+    <linearGradient id="abg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E9F7EE"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EBF5FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" rx="28" fill="url(#abg)"/>
+  <circle cx="290" cy="280" r="165" fill="#D3F0DC" fill-opacity="0.72" stroke="#14532D" stroke-width="2.5"/>
+  <circle cx="510" cy="280" r="165" fill="#D6EAFF" fill-opacity="0.72" stroke="#0F3D75" stroke-width="2.5"/>
+  <circle cx="400" cy="280" r="56" fill="#0A2540"/>
+  <circle cx="400" cy="280" r="18" fill="#F97316"/>
+  <text x="235" y="274" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#14532D">BODY</text>
+  <text x="235" y="298" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#0B131E">NUTRICIÓN</text>
+  <text x="565" y="274" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#0F3D75">MIND</text>
+  <text x="565" y="298" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#0B131E">CONTROL</text>
+  <text x="400" y="495" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="600" fill="#2B3746">PABLO ROBLES · [VERIFIED_CLIENT_PHOTOS]</text>
+</svg>
