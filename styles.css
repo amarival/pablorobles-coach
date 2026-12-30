@@ -108,25 +108,9 @@
   --pop-orange-hover: #fb923c;
   --pop-orange-deep: #c2410c;
 
-  /* Dynamic Active Theme Defaults (Router) */
-  --theme-accent: var(--well-blue);
-  --theme-pop: var(--pop-orange);
-  --theme-tint: var(--well-soft);
   --shadow-card: 0 18px 40px -18px rgba(10, 37, 64, 0.16), 0 4px 12px -4px rgba(10, 37, 64, 0.08);
   --shadow-lift: 0 28px 56px -18px rgba(10, 37, 64, 0.24), 0 10px 24px -8px rgba(10, 37, 64, 0.12);
   --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-[data-theme="nutrition"] {
-  --theme-accent: var(--nutri-deep);
-  --theme-pop: var(--pop-orange);
-  --theme-tint: var(--nutri-soft);
-}
-
-[data-theme="change"] {
-  --theme-accent: var(--well-blue);
-  --theme-pop: var(--pop-orange);
-  --theme-tint: var(--well-soft);
 }
 
 /* 3. Reset & Accessibility Foundations */
@@ -1390,33 +1374,42 @@ p:last-child {
   display: none;
   justify-content: center;
   align-items: center;
-  gap: 8px;
-  margin-top: 18px;
+  gap: 2px;
+  margin-top: 12px;
 }
 
 .carousel-dot {
-  width: 10px;
-  height: 10px;
-  min-width: 10px;
-  min-height: 10px;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
   padding: 0;
   border: none;
-  border-radius: var(--radius-pill);
-  background: rgba(11, 19, 30, 0.25);
+  background: transparent;
   cursor: pointer;
+}
+
+.carousel-dot::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: var(--radius-pill);
+  background: rgba(11, 19, 30, 0.28);
   transition: width 0.25s var(--ease-spring), background-color 0.25s ease;
 }
 
-.carousel-dot.is-active {
+.carousel-dot.is-active::before {
   width: 28px;
   background: var(--pop-orange-deep);
 }
 
-.dark-band .carousel-dot {
-  background: rgba(255, 255, 255, 0.35);
+.dark-band .carousel-dot::before {
+  background: rgba(255, 255, 255, 0.38);
 }
 
-.dark-band .carousel-dot.is-active {
+.dark-band .carousel-dot.is-active::before {
   background: var(--pop-orange);
 }
 
@@ -1654,6 +1647,24 @@ p:last-child {
   font-weight: 700;
   font-size: 0.88rem;
   padding-left: 6px;
+}
+
+@media (max-width: 390px) {
+  .mobile-sticky-cta {
+    padding: 8px 10px;
+    gap: 8px;
+  }
+  .mobile-sticky-cta span {
+    font-size: 0.8rem;
+  }
+  .tab-bar {
+    width: 100%;
+    border-radius: var(--radius-md);
+  }
+  .tab-pill {
+    flex: 1 1 100%;
+    text-align: center;
+  }
 }
 
 @media (min-width: 960px) {
