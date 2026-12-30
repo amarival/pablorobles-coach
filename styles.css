@@ -749,6 +749,94 @@ p:last-child {
     linear-gradient(180deg, #eef5f9 0%, #ffffff 30%, #f6fafe 100%);
 }
 
+.surface-proof-deck {
+  background:
+    radial-gradient(circle at 22% 18%, rgba(249, 115, 22, 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 80% 82%, rgba(211, 240, 220, 0.52) 0%, transparent 44%),
+    linear-gradient(165deg, #eef6fb 0%, #fbfdff 52%, #f4f9f6 100%);
+}
+
+.surface-closing-split {
+  background:
+    radial-gradient(circle at 10% 50%, rgba(187, 247, 208, 0.45) 0%, transparent 45%),
+    radial-gradient(circle at 90% 50%, rgba(186, 230, 253, 0.52) 0%, transparent 45%),
+    linear-gradient(180deg, #f4f9f6 0%, #ffffff 48%, #eef4fa 100%);
+}
+
+.surface-nutri-offer {
+  background:
+    radial-gradient(circle at 82% 16%, rgba(249, 115, 22, 0.12) 0%, transparent 40%),
+    radial-gradient(circle at 14% 84%, rgba(187, 247, 208, 0.72) 0%, transparent 46%),
+    linear-gradient(170deg, #f4fbf6 0%, #ffffff 46%, #eaf7ee 100%);
+}
+
+.surface-nutri-proof {
+  background:
+    radial-gradient(circle at 20% 24%, rgba(211, 240, 220, 0.75) 0%, transparent 42%),
+    radial-gradient(circle at 86% 78%, rgba(20, 83, 45, 0.07) 0%, transparent 40%),
+    linear-gradient(180deg, #eaf7ee 0%, #fbfefb 54%, #eef9f2 100%);
+}
+
+.surface-nutri-coach {
+  background:
+    radial-gradient(circle at 76% 24%, rgba(211, 240, 220, 0.85) 0%, transparent 45%),
+    radial-gradient(circle at 18% 76%, rgba(249, 115, 22, 0.08) 0%, transparent 38%),
+    linear-gradient(155deg, #eef9f2 0%, #ffffff 55%, #f5fcf7 100%);
+}
+
+.surface-nutri-faq {
+  background:
+    radial-gradient(circle at 12% 18%, rgba(187, 247, 208, 0.55) 0%, transparent 40%),
+    radial-gradient(rgba(20, 83, 45, 0.055) 1px, transparent 1px),
+    linear-gradient(180deg, #f5fcf7 0%, #ffffff 42%, #f4fbf6 100%);
+  background-size: 100% 100%, 32px 32px, 100% 100%;
+}
+
+.surface-change-offer {
+  background:
+    radial-gradient(circle at 84% 18%, rgba(249, 115, 22, 0.1) 0%, transparent 40%),
+    radial-gradient(circle at 14% 82%, rgba(186, 230, 253, 0.78) 0%, transparent 46%),
+    linear-gradient(170deg, #f2f8ff 0%, #ffffff 46%, #e8f3ff 100%);
+}
+
+.surface-change-proof {
+  background:
+    radial-gradient(circle at 18% 22%, rgba(214, 234, 255, 0.8) 0%, transparent 44%),
+    radial-gradient(circle at 88% 76%, rgba(15, 61, 117, 0.08) 0%, transparent 42%),
+    linear-gradient(180deg, #e8f3ff 0%, #fafdff 54%, #edf6ff 100%);
+}
+
+.surface-change-coach {
+  background:
+    radial-gradient(circle at 78% 24%, rgba(214, 234, 255, 0.88) 0%, transparent 45%),
+    radial-gradient(circle at 16% 78%, rgba(249, 115, 22, 0.07) 0%, transparent 38%),
+    linear-gradient(155deg, #edf6ff 0%, #ffffff 55%, #f3f9ff 100%);
+}
+
+.surface-change-faq {
+  background:
+    radial-gradient(circle at 14% 18%, rgba(186, 230, 253, 0.6) 0%, transparent 42%),
+    radial-gradient(rgba(15, 61, 117, 0.055) 1px, transparent 1px),
+    linear-gradient(180deg, #f3f9ff 0%, #ffffff 42%, #f2f8ff 100%);
+  background-size: 100% 100%, 32px 32px, 100% 100%;
+}
+
+/* Staggered Editorial Proof Deck (varied geometry on desktop, swipe carousel on mobile) */
+@media (min-width: 900px) {
+  .proof-stagger {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr 1fr;
+    align-items: start;
+    gap: 24px;
+  }
+  .proof-stagger > :nth-child(2) {
+    margin-top: 24px;
+  }
+  .proof-stagger > :nth-child(3) {
+    margin-top: 10px;
+  }
+}
+
 /* Rich Dark Contrast Bands (NEVER flat slabs) */
 .dark-band {
   color: var(--ink-inverse);
