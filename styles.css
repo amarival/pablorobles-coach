@@ -1,0 +1,110 @@
+/* Initial Stage 2 baseline stylesheet — full design tokens & visual system arrive in Stage 3 */
+:root {
+  --bg-page: #f8f7f4;
+  --bg-surface: #ffffff;
+  --text-primary: #1a1d1a;
+  --text-muted: #4b524c;
+  --border-subtle: #dcdad2;
+  --accent-default: #1f4e5f;
+  --max-width: min(1580px, 94vw);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+.container {
+  width: var(--max-width);
+  margin-inline: auto;
+}
+
+.site-header {
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 1rem 0;
+}
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.brand {
+  font-weight: 700;
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.site-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.site-header nav a {
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.site-header nav a:hover,
+.site-header nav a:focus-visible {
+  text-decoration: underline;
+}
+
+.shell {
+  width: var(--max-width);
+  margin: 4rem auto;
+}
+
+.scaffold-card {
+  max-width: 640px;
+  margin-inline: auto;
+  padding: 2.5rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+}
+
+.eyebrow {
+  margin: 0 0 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.lang-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.btn-choice {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  background-color: var(--accent-default);
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.btn-choice:hover,
+.btn-choice:focus-visible {
+  opacity: 0.9;
+}
